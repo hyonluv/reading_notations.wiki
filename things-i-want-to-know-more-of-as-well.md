@@ -1,6 +1,6 @@
-## Table of contents 
+## [Table of contents](https://github.com/hyonluv/reading_notations.git) 
 
-# Why this topic means so much to me,  well it is because i am starting habits that will litterally be with me everyday in this career,  so that means alot to know vs and github. 
+# Why this topic means so much to me,  well it is because i am starting habits that will litterally be with me everyday in this career,  so that means alot to know vs and github and vs. 
 
 # Communicate using Markdown
 Organize ideas and collaborate using Markdown, a lightweight language for text formatting.
